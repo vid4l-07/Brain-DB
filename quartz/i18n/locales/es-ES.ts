@@ -9,12 +9,12 @@ export default {
     callout: {
       note: "Nota",
       abstract: "Resumen",
-      info: "Información",
+      info: "Info",
       todo: "Por hacer",
-      tip: "Consejo",
+      tip: "Tip",
       success: "Éxito",
       question: "Pregunta",
-      warning: "Advertencia",
+      warning: "Warning",
       failure: "Fallo",
       danger: "Peligro",
       bug: "Error",
@@ -23,7 +23,7 @@ export default {
     },
     backlinks: {
       title: "Retroenlaces",
-      noBacklinksFound: "No se han encontrado retroenlaces",
+      noBacklinksFound: "No se han encontrado backlink",
     },
     themeToggle: {
       lightMode: "Modo claro",

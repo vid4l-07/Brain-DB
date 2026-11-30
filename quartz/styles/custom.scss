@@ -52,6 +52,10 @@ tbody, li, p {
   }
 }
 
+.right, .left {
+  font-size: .9rem;
+}
+
 .right {
   justify-content: space-between;
 }
@@ -73,6 +77,10 @@ a {
 
 a[role="anchor"] {
     display: none;
+}
+
+h3>.internal {
+  font-size: 1.4rem;
 }
 
 audio, video {
@@ -101,10 +109,6 @@ ol.overflow.gradient-active {
 
 .internal {
   background-color: transparent;
-}
-
-h3>.internal {
-  font-size: 1.4rem;
 }
 
 pre {

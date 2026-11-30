@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   analytics:
     provider: plausible 
-  locale: en-US
+  locale: es-ES
   baseUrl: vid4l-07.github.io/Brain-DB
   ignorePatterns:
     - private
@@ -211,6 +211,8 @@ plugins:
       position: right
       priority: 40
       display: desktop-only
+    options:
+      title: Contenido
 
   - source: github:quartz-community/content-meta
     enabled: true
