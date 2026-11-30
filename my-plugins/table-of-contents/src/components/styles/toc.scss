@@ -43,7 +43,28 @@ ul.toc-content.overflow {
   padding: 0;
   max-height: calc(100% - 2rem);
   overscroll-behavior: contain;
-  list-style: none;
+
+  & > li {
+    position: relative;
+    padding-left: 0.75rem;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.2rem;
+      bottom: 0.2rem;
+      width: 2px;
+      border-radius: 2px;
+      background: var(--secondary);
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    &:has(> a.in-view)::before {
+      opacity: 1;
+    }
+  }
 
   & > li > a {
     color: var(--dark);
@@ -58,7 +79,7 @@ ul.toc-content.overflow {
 
   @for $i from 0 through 6 {
     & .depth-#{$i} {
-      padding-left: calc(1rem * #{$i});
+      padding-left: calc(0.75rem + 1rem * #{$i});
     }
   }
 
