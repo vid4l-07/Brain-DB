@@ -154,4 +154,4 @@ int* pArrStl = arr_stl.data(); // Obtener puntero al primer elemento
 > [!note]
 > `std::vector` (tamaño dinámico) y `std::array` (tamaño fijo, conocido en tiempo de compilación) tienen APIs equivalentes a los vectores y arrays de la STL.
 
-> Siguiente: [[Operators|Operators]]
+> Siguiente: [[Operadores|Operators]]

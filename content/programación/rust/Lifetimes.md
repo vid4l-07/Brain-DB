@@ -173,4 +173,4 @@ where
 | Lifetime estático         | `'static`     | Vive durante toda la ejecución                           |
 | Restricciones de lifetime | `T: 'a`       | `T` contiene referencias que viven al menos `'a`         |
 
-> Siguiente: [[Modules|Modules]]
+> Siguiente: [[Módulos|Modules]]

@@ -37,4 +37,4 @@ let x = x * 2;    // Otra variable x nueva
 > let spaces = spaces.len();   // usize (same name, different type!)
 > ```
 
-> Siguiente: [[programación/rust/Data Types|Data Types]]
+> Siguiente: [[programación/rust/Tipos de Datos|Tipos de Datos]]

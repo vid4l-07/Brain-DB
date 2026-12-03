@@ -82,7 +82,7 @@ std::transform(v.begin(), v.end(), v.begin(),
 
 ## Algoritmos con lambdas
 
-Muchos algoritmos aceptan un **predicado** (función que devuelve `bool`), idealmente una [[programación/c++/Functions#Lambda functions|lambda]]:
+Muchos algoritmos aceptan un **predicado** (función que devuelve `bool`), idealmente una [[programación/c++/Funciones#Lambda functions|lambda]]:
 
 ```cpp
 auto it = std::find_if(v.begin(), v.end(),
@@ -94,4 +94,4 @@ int has_any = std::any_of(v.begin(), v.end(),
 > [!note]
 > Los algoritmos de la STL aceptan lambdas como argumentos y operan sobre iteradores (`[begin, end)`).
 
-> Siguiente: [[Files|Files]]
+> Siguiente: [[Archivos|Files]]

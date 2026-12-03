@@ -61,6 +61,6 @@ std::string s = std::to_string(42);  // number → string
 > `std::string` es una única clase que puede crecer dinámicamente. Los literales como `"Hello"` son en realidad `const char*` (un array de caracteres), pero se convierten implícitamente a `std::string`.
 
 > [!tip]
-> `std::string` gestiona su memoria automáticamente ([[Dynamic Memory and Smart Pointers|Dynamic Memory and Smart Pointers]]), por lo que no es necesario liberarla manualmente.
+> `std::string` gestiona su memoria automáticamente ([[Memoria dinámica y Smart pointers|Dynamic Memory and Smart Pointers]]), por lo que no es necesario liberarla manualmente.
 
-> Siguiente: [[Arrays and Vectors|Arrays and Vectors]]
+> Siguiente: [[Arrays y Vectores|Arrays and Vectors]]

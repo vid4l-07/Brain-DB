@@ -81,4 +81,4 @@ println!("{}", s3); // OK: s3 ahora contiene "Hello, world!"
 > [!warning] Importante
 > Solo puedes tener **una referencia mutable** o **varias referencias inmutables** a la vez, pero nunca ambas al mismo tiempo. Esto previene condiciones de carrera (race conditions) en tiempo de compilación.
 
-> Siguiente: [[programación/rust/Control Flow|Control Flow]]
+> Siguiente: [[programación/rust/Control de Flujo|Control de Flujo]]

@@ -81,7 +81,7 @@ person_mutable.destroy(); // person_mutable ya no es válido después
 ```
 
 > [!note]
-> Consulta [[Ownership and Borrowing|Ownership and Borrowing]] para entender por qué `self` consume el objeto y `&self`/`&mut self` lo toman prestado.
+> Consulta [[Ownership y Borrowing|Ownership and Borrowing]] para entender por qué `self` consume el objeto y `&self`/`&mut self` lo toman prestado.
 
 | Parámetro   | Tipo                | Descripción                                         |
 | ----------- | ------------------- | --------------------------------------------------- |

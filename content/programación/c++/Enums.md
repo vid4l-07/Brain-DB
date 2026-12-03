@@ -34,4 +34,4 @@ Color c = Color::RED; // Se debe usar el prefijo Color::
 int value = static_cast<int>(Color::BLUE); // Explicitly converts to int
 ```
 
-> Siguiente: [[programación/c++/Functions|Functions]]
+> Siguiente: [[programación/c++/Funciones|Funciones]]

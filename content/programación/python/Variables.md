@@ -77,4 +77,4 @@ PI = 3.14159
 > [!warning]
 > Esto es solo una convención. Python no impide la reasignación de variables en MAYÚSCULAS.
 
-> Siguiente: [[programación/python/Data Types|Data Types]]
+> Siguiente: [[programación/python/Tipos de Datos|Tipos de Datos]]

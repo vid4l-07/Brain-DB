@@ -76,7 +76,7 @@ match age {
 ```
 
 > [!tip]
-> `match` se usa mucho con [[Option and Result|Option and Result]] para manejar de forma elegante valores ausentes o errores:
+> `match` se usa mucho con [[Option y Result|Option and Result]] para manejar de forma elegante valores ausentes o errores:
 > ```rust
 > match option {
 >     Some(value) => println!("Has value: {}", value),
@@ -131,7 +131,7 @@ for i in 0..=10 {
 }
 ```
 
-Permite iterar sobre [[programación/rust/Data Types#Composite data|tipos compuestos]].
+Permite iterar sobre [[programación/rust/Tipos de Datos#Composite data|tipos compuestos]].
 ```rust
 // Referencia al array (evita la copia)
 for value in &array {
@@ -157,4 +157,4 @@ for element in &mut vector {
 > [!tip]
 > `for` es preferible a `while` o `loop` cuando se sabe cuántas iteraciones se necesitan. El compilador puede optimizarlo mejor.
 
-> Siguiente: [[Functions and Closures|Functions and Closures]]
+> Siguiente: [[Funciones y Closures|Functions and Closures]]

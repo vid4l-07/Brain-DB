@@ -34,4 +34,4 @@ int var3 = var1;       // var1 del namespace group
 > [!warning]
 > Evita abusar de `using namespace` en programas grandes: puede causar ambigüedades cuando dos namespaces definen el mismo nombre.
 
-> Siguiente: [[Exceptions and Errors|Exceptions and Errors]]
+> Siguiente: [[Excepciones y Errores|Exceptions and Errors]]

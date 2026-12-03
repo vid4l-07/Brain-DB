@@ -55,7 +55,7 @@ auto it = vec.begin(); // en lugar de std::vector<int>::iterator it
 > `auto` deduce el tipo en tiempo de compilación; una vez deducido es como si hubieras escrito el tipo a mano. El tipo no cambia en tiempo de ejecución.
 
 > [!note]
-> `auto` se puede combinar con `const` y `&` (referencias), por ejemplo `const auto& x = vec;`. Esto se verá en [[Arrays and Vectors|Arrays and Vectors]].
+> `auto` se puede combinar con `const` y `&` (referencias), por ejemplo `const auto& x = vec;`. Esto se verá en [[Arrays y Vectores|Arrays and Vectors]].
 
 # Conversión implícita
 

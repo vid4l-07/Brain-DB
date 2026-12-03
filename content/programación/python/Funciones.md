@@ -155,4 +155,4 @@ def greet(name: str) -> str:
 > [!note]
 > Las type hints son opcionales y no se aplican en tiempo de ejecución. Son útiles para documentación y herramientas de análisis estático.
 
-> Siguiente: [[Classes|Classes]]
+> Siguiente: [[Clases|Classes]]

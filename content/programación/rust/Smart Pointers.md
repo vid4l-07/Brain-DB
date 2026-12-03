@@ -86,7 +86,7 @@ println!("{:?}", another_list); // OK
 ```
 
 > [!warning]
-> `Rc<T>` solo funciona en **un único hilo**. No se puede compartir entre hilos. Usa `Arc<T>` para [[Concurrency|concurrencia]].
+> `Rc<T>` solo funciona en **un único hilo**. No se puede compartir entre hilos. Usa `Arc<T>` para [[Concurrencia|concurrencia]].
 
 > [!warning]
 > `Rc<T>` es **inmutable** por defecto. No puedes modificar los datos internos directamente. Para ello, usa `RefCell<T>`.

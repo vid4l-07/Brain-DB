@@ -28,4 +28,4 @@ bool result = (a > b) && (b != 0); // Operadores lógicos y de comparación
 > [!note]
 > Los operadores lógicos y de comparación más comunes son: `>`, `<`, `>=`, `<=`, `==`, `!=`, `&&`, `||`, `!`.
 
-> Siguiente: [[programación/c++/Control Flow|Control Flow]]
+> Siguiente: [[programación/c++/Control de Flujo|Control de Flujo]]

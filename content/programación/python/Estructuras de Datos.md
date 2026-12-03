@@ -500,4 +500,4 @@ groups = {
 | `a <= b` | `a` es subconjunto de `b`     |
 | `a >= b` | `a` es superconjunto de `b`   |
 
-> Siguiente: [[programación/python/Control Flow|Control Flow]]
+> Siguiente: [[programación/python/Control de Flujo|Control de Flujo]]

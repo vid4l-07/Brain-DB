@@ -121,7 +121,7 @@ let exists: bool = array.contains(&3);       // Contiene un elemento
 ```
 
 > [!tip]
-> `array.get(i)` devuelve `Option<&T>`, retornando `None` si el índice está fuera de los límites en lugar de provocar un panic. Consulta [[Option and Result|Option and Result]].
+> `array.get(i)` devuelve `Option<&T>`, retornando `None` si el índice está fuera de los límites en lugar de provocar un panic. Consulta [[Option y Result|Option and Result]].
 
 ## Vectores
 
@@ -239,7 +239,7 @@ let to_str: &str = &mutable_string;
 let string_to_integer: i32 = string.parse().unwrap_or(0);  // Devuelve 0 si falla
 let integer_to_string: String = integer.to_string();
 ```
-`.parse()` devuelve un [[Option and Result#Result <T, E >|Result]].
+`.parse()` devuelve un [[Option y Result#Result <T, E >|Result]].
 
 ## Métodos de cadenas de texto
 
@@ -262,4 +262,4 @@ s.char_indices();          // iterador de tuplas (índice, carácter)
 > [!warning]
 > Las cadenas de Rust son UTF-8. Acceder a un carácter por índice no siempre es O(1), ya que un carácter Unicode puede ocupar varios bytes. Usa `.chars()` para iterar sobre caracteres.
 
-> Siguiente: [[Ownership and Borrowing|Ownership and Borrowing]]
+> Siguiente: [[Ownership y Borrowing|Ownership and Borrowing]]

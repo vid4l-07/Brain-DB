@@ -13,7 +13,7 @@ panic!("Fatal error");
 
 # Errores recuperables: `Result<T, E>`
 
-Representa el resultado de una operación que puede fallar. Consulta [[Option and Result#Result<T, E>|Option and Result]].
+Representa el resultado de una operación que puede fallar. Consulta [[Option y Result#Result<T, E>|Option and Result]].
 
 ```rust
 use std::fs;
@@ -38,6 +38,6 @@ fn read_file(path: &str) -> Result<String, std::io::Error> {
 ```
 
 > [!note]
-> El operador `?` solo se puede usar en funciones que devuelven `Result` u `Option`. Consulta [[Option and Result|Option and Result]]
+> El operador `?` solo se puede usar en funciones que devuelven `Result` u `Option`. Consulta [[Option y Result|Option and Result]]
 
 > Siguiente: [[Smart Pointers|Smart Pointers]]

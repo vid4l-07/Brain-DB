@@ -58,4 +58,4 @@ Box<> defaultBox(42); // Usa el valor por defecto int para T
 std::cout << defaultBox.getValue(); // Imprime 42
 ```
 
-> Siguiente: [[Containers Iterators and Algorithms|Containers Iterators and Algorithms]]
+> Siguiente: [[Contenedores Iteradores y Algoritmos|Containers Iterators and Algorithms]]

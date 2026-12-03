@@ -2,7 +2,7 @@ Rust permite ejecutar múltiples tareas a la vez con garantías de seguridad en 
 
 # Hilos
 
-Se crean con `std::thread::spawn`. Cada hilo ejecuta una [[Functions and Closures#Closures|closure]] en paralelo.
+Se crean con `std::thread::spawn`. Cada hilo ejecuta una [[Funciones y Closures#Closures|closure]] en paralelo.
 
 ```rust
 use std::thread;
@@ -28,7 +28,7 @@ thread.join().unwrap(); // Bloquea hasta que el hilo termina
 
 ## Capturar variables con move
 
-Para que un hilo acceda a datos del hilo principal, es necesario transferir la propiedad (ownership) con `move`. Consulta [[Ownership and Borrowing#Move semantics|Ownership y move semantics]].
+Para que un hilo acceda a datos del hilo principal, es necesario transferir la propiedad (ownership) con `move`. Consulta [[Ownership y Borrowing#Move semantics|Ownership y move semantics]].
 
 ```rust
 use std::thread;
@@ -147,7 +147,7 @@ async fn main() {
 
 `tokio::spawn` lanza una tarea async en segundo plano mientras se ejecutan otras tareas, y devuelve un `JoinHandle` para esperar su resultado más tarde.
 
-`JoinHandle.await` espera a la tarea si no ha terminado y devuelve un `Result<T, JoinError>`. Consulta [[Option and Result#Result<T, E>|Option and Result]].
+`JoinHandle.await` espera a la tarea si no ha terminado y devuelve un `Result<T, JoinError>`. Consulta [[Option y Result#Result<T, E>|Option and Result]].
 
 `JoinHandle.await.unwrap()` extrae los datos o hace panic si hay un error (no recomendado).
 

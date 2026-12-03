@@ -187,6 +187,6 @@ let opt2 = opt.clone();    // Clone
 ```
 
 > [!note]
-> Las [[Functions and Closures#Closures|closures]] implementan los traits `Fn`, `FnMut` y `FnOnce` dependiendo de cómo capturan las variables. Esto permite pasar closures como argumentos de funciones genéricas.
+> Las [[Funciones y Closures#Closures|closures]] implementan los traits `Fn`, `FnMut` y `FnOnce` dependiendo de cómo capturan las variables. Esto permite pasar closures como argumentos de funciones genéricas.
 
-> Siguiente: [[Option and Result|Option and Result]]
+> Siguiente: [[Option y Result|Option and Result]]

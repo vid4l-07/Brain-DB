@@ -352,4 +352,4 @@ with FileManager("data.txt", "w") as f:
 # el archivo se cierra automáticamente
 ```
 
-> Siguiente: [[Decorators]]
+> Siguiente: [[Decoradores]]

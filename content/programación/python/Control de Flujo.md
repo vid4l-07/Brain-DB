@@ -114,4 +114,4 @@ for i in range(3):
 # (2,0) (2,1) (2,2)
 ```
 
-> Siguiente: [[programación/python/Functions|Functions]]
+> Siguiente: [[programación/python/Funciones|Funciones]]

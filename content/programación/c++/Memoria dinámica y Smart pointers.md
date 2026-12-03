@@ -76,4 +76,4 @@ public:
 > [!note]
 > RAII garantiza la liberación de recursos incluso ante excepciones o un `return` anticipado: el destructor siempre se ejecuta al salir del ámbito. Es la base de los smart pointers y de muchos tipos de la STL (como `std::string` o `std::ofstream`).
 
-> Siguiente: [[programación/c++/Objects|Objects]]
+> Siguiente: [[programación/c++/Objetos|Objetos]]

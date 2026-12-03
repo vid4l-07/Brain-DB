@@ -144,4 +144,4 @@ obj._protected      # 2 (accesible pero no recomendado)
 obj._Example__private   # 3 (acceso mediante name mangling)
 ```
 
-> Siguiente: [[Modules and Packages]]
+> Siguiente: [[Módulos y Paquetes]]

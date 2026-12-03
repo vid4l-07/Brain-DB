@@ -118,7 +118,7 @@ public:
 ```
 
 > [!note]
-> El destructor se llama automáticamente al salir del ámbito, incluso si hay una excepción. Esta es la base de [[Dynamic Memory and Smart Pointers|RAII]].
+> El destructor se llama automáticamente al salir del ámbito, incluso si hay una excepción. Esta es la base de [[Memoria dinámica y Smart pointers|RAII]].
 
 > [!warning]
 > Si la clase tiene un destructor, es importante pensar en el manejo de copias y movimientos de la clase ([[Move Semantics#Rule of Three|Regla de los Tres]]). De lo contrario, puede haber dobles liberaciones o fugas.
@@ -213,4 +213,4 @@ Solo es necesario pasar los archivos de implementación (`.cpp`) al compilador.
 g++ main.cpp Person.cpp -o program
 ```
 
-> Siguiente: [[Inheritance and Polymorphism|Inheritance and Polymorphism]]
+> Siguiente: [[Herencia y Polimorfismo|Inheritance and Polymorphism]]

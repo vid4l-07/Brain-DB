@@ -71,4 +71,4 @@ increment(x);  // x is now 6
 > [!warning]
 > En C++ los punteros y las referencias son manuales: el compilador no comprueba automáticamente si apuntan a memoria válida. Eres responsable de asegurarte de que sean válidos y de no desreferenciar punteros nulos o liberados.
 
-> Siguiente: [[Dynamic Memory and Smart Pointers|Dynamic Memory and Smart Pointers]]
+> Siguiente: [[Memoria dinámica y Smart pointers|Dynamic Memory and Smart Pointers]]

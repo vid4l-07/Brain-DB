@@ -159,4 +159,4 @@ c.area = 100     # AttributeError: can't set attribute
 | `@abc.abstractmethod`  | Define métodos abstractos en clases base                  |
 | `@dataclass`           | Genera métodos comunes para clases de datos              |
 
-> Siguiente: [[programación/python/Objects|Objects]]
+> Siguiente: [[programación/python/Objetos|Objetos]]

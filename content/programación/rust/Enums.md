@@ -26,7 +26,7 @@ let outcome: Outcome = Outcome::Success(42);
 ```
 
 > [!note]
-> Los enums estándar `Option` y `Result` de Rust son ejemplos de enums con datos. Consulta [[Option and Result|Option and Result]].
+> Los enums estándar `Option` y `Result` de Rust son ejemplos de enums con datos. Consulta [[Option y Result|Option and Result]].
 
 # Enum genérico
 

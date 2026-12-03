@@ -18,7 +18,7 @@ match option {
 }
 ```
 
-Consulta [[programación/rust/Control Flow#Match|Control Flow]].
+Consulta [[programación/rust/Control de Flujo#Match|Control Flow]].
 
 ## Patrón con if let
 
@@ -120,4 +120,4 @@ option.as_ref();                              // Devuelve Option<&T> / Result<&T
 > [!tip]
 > `as_ref()` es útil cuando necesitas una referencia al valor sin consumir el Option/Result original.
 
-> Siguiente: [[Error Handling|Error Handling]]
+> Siguiente: [[Manejo de Errores|Error Handling]]

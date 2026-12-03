@@ -168,6 +168,6 @@ fn hello() {
 ```
 
 > [!tip]
-> Las macros de atributo son la base de frameworks como Tokio (`#[tokio::main]`), Rocket (`#[get("/")]`) y serde (`#[derive(Serialize)]`). Consulta [[Concurrency#Runtime|Concurrencia]] para ver un ejemplo con Tokio.
+> Las macros de atributo son la base de frameworks como Tokio (`#[tokio::main]`), Rocket (`#[get("/")]`) y serde (`#[derive(Serialize)]`). Consulta [[Concurrencia#Runtime|Concurrencia]] para ver un ejemplo con Tokio.
 
-> Siguiente: [[Concurrency|Concurrency]]
+> Siguiente: [[Concurrencia|Concurrency]]

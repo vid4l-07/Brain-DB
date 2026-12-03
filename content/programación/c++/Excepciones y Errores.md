@@ -53,4 +53,4 @@ try {
 > [!warning]
 > En C++ las excepciones se propagan automáticamente si no se capturan, lo que termina el programa (`std::terminate`) si no hay ningún `catch`.
 
-> Siguiente: [[Pointers and References|Pointers and References]]
+> Siguiente: [[Punteros y Referencias|Pointers and References]]

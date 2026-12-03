@@ -133,4 +133,4 @@ int("42")           # 42
 float("3.14")       # 3.14
 ```
 
-> Siguiente: [[Data Structures|Data Structures]]
+> Siguiente: [[Estructuras de Datos|Data Structures]]

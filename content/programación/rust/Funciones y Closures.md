@@ -34,7 +34,7 @@ fn no_return() {
 ```
 
 > [!warning]
-> Si pones `;` al final de la expresión de retorno, se convierte en una sentencia y la función devuelve `()` ([[programación/rust/Data Types#Empty tuple (unit)|unit]]). Asegúrate de que la última línea **no** termine en `;` si quieres devolver un valor.
+> Si pones `;` al final de la expresión de retorno, se convierte en una sentencia y la función devuelve `()` ([[programación/rust/Tipos de Datos#Empty tuple (unit)|unit]]). Asegúrate de que la última línea **no** termine en `;` si quieres devolver un valor.
 
 # Closures
 
@@ -96,7 +96,7 @@ println!("{}", name); // ERROR: name se movió a la closure
 ```
 
 > [!note]
-> `move` es especialmente importante en [[Concurrency|concurrencia]], donde la closure puede ejecutarse después de que la función que la creó haya terminado.
+> `move` es especialmente importante en [[Concurrencia|concurrencia]], donde la closure puede ejecutarse después de que la función que la creó haya terminado.
 
 ## Diferencia entre closures y funciones
 
@@ -108,6 +108,6 @@ println!("{}", name); // ERROR: name se movió a la closure
 | Tamaño en memoria  | Fijo    | Variable (depende de lo que capture)        |
 
 > [!tip]
-> Las closures se usan con frecuencia como argumentos de métodos de iteradores (`.map()`, `.filter()`, `.fold()`, etc.) y en [[Concurrency#async fn|async]].
+> Las closures se usan con frecuencia como argumentos de métodos de iteradores (`.map()`, `.filter()`, `.fold()`, etc.) y en [[Concurrencia#async fn|async]].
 
 > Siguiente: [[programación/rust/Enums|Enums]]
