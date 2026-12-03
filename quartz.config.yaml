@@ -258,10 +258,17 @@ plugins:
       condition: is-index
     options:
       title: Publicaciones recientes
-      limit: 7
+      limit: 10
       showTags: true
       hideTagPages: true
       hideFolderPages: true
+
+  - source: ./my-plugins/back-to-top
+    enabled: true
+    layout:
+      position: afterBody
+      priority: 110
+
 
   - source: github:quartz-community/spacer
     enabled: true
@@ -316,6 +323,8 @@ layout:
       direction: row
   byPageType:
     "404":
+      exclude:
+        - back-to-top
       positions:
         beforeBody: []
         left: []

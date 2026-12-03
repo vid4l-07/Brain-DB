@@ -1,0 +1,26 @@
+.back-to-top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem 0 1rem;
+}
+
+.back-to-top-button {
+  background: transparent;
+  color: var(--secondary);
+  border: none;
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  font-family: var(--bodyFont);
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.back-to-top-button:hover,
+.back-to-top-button:focus-visible {
+  color: var(--tertiary);
+  border-color: var(--tertiary);
+  background-color: var(--highlight);
+  outline: none;
+}
