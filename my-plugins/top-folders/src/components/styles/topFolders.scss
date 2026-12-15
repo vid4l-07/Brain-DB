@@ -12,6 +12,11 @@
   margin: 0;
 }
 
+.top-folders-title>a {
+  color: var(--dark);
+  font-weight: 600 !important;
+}
+
 .top-folders-nav {
   display: flex;
   flex-wrap: wrap;

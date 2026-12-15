@@ -22,8 +22,8 @@ export default {
       quote: "Cita",
     },
     backlinks: {
-      title: "Retroenlaces",
-      noBacklinksFound: "No se han encontrado backlink",
+      title: "Backlinks",
+      noBacklinksFound: "No se han encontrado backlinks",
     },
     themeToggle: {
       lightMode: "Modo claro",
