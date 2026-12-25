@@ -37,8 +37,8 @@ configuration:
         selection_fg: "#81a1c1" 
 
       darkMode:
-        light: "#191D24"
-        darker: "#1e222a"
+        light: "#13161c"
+        darker: "#191D24"
         lightgray: "#242933"
         gray: "#2e3440"
         darkgray: "#d8dee9"
